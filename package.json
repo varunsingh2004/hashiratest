@@ -1,0 +1,16 @@
+{
+  "name": "hashira-polynomial",
+  "version": "1.0.0",
+  "description": "Compute polynomial coefficients from mixed-base y-values at integer x via Lagrange interpolation (BigInt exact).",
+  "type": "module",
+  "bin": {
+    "hashira-poly": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "sample1": "node src/cli.js tests/testcase1.json",
+    "sample2": "node src/cli.js tests/testcase2.json"
+  },
+  "license": "MIT"
+}
+
